@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Browser Search for Alfred",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lists this browser's tabs, bookmarks and history for Alfred, and brings a tab to the front.",
   "icons": {
     "48": "icons/icon-48.png",

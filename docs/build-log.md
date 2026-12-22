@@ -58,3 +58,10 @@ Shariq imported 0.3.0 and tried `tab` with Safari, Chrome and Firefox. Chrome's 
 - The workflow and the add-on are both 1.0.0, and `docs/release-notes/1.0.0.md` is written. The release notes cover the three keywords across the five browsers, how to install, what the add-on can see, and the known limits (Safari's private-window tabs are listed, Firefox data shows only while Firefox runs, Brave and Edge are tested only with stand-ins).
 - Decisions: the add-on is listed on addons.mozilla.org rather than only signed for self-distribution; it declares `browsingActivity` and `bookmarksInfo` because Mozilla requires a data collection declaration for new add-ons and lists bookmarks separately from browsing activity; and it needs Firefox 140 or later, the first version that shows Firefox's built-in consent for that declaration. The README and the workflow's readme say so next to the add-on link.
 - The real-Firefox gate result, and the release itself, are recorded later.
+
+## 2026-12-22: 1.0.1 prepared, suite icon
+
+- New icon in the Bundle suite's colour field frame, which Shariq chose on Dec 15 for all his apps: a rounded tile with a teal gradient (#1fc2b0 to #0f6f68, top left to bottom right) and one white magnifier inside the centre 52% of the tile, strokes 7% of the tile with round ends. The 48 px add-on icon uses 9% strokes so it still reads small. No texture, shine or drawn shadow.
+- `assets/icon.svg` is the source (`assets/icon-small.svg` for small sizes). The PNGs were drawn with CairoSVG on Linux, not with `scripts/render-icon.sh`, so re-rendering on a Mac with Quick Look may differ by a pixel at the edges.
+- The workflow and the add-on are both 1.0.1 because a new add-on icon needs a new add-on version on addons.mozilla.org. Nothing else changed. Release notes: `docs/release-notes/1.0.1.md`.
+- Not done here: submitting 1.0.1 to addons.mozilla.org and the GitHub release. Both wait on Shariq.

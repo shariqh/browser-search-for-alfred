@@ -86,7 +86,7 @@ test("reconnectDelayMs doubles from 1000 and caps at 10000", () => {
 test("manifest.json", () => {
   assert.equal(manifest.manifest_version, 2);
   assert.equal(manifest.name, "Browser Search for Alfred");
-  assert.equal(manifest.version, "1.0.0");
+  assert.equal(manifest.version, "1.0.1");
   assert.equal(manifest.background.persistent, true);
   assert.deepEqual(manifest.background.scripts, ["handler.js", "background.js"]);
   assert.deepEqual(manifest.permissions, ["nativeMessaging", "tabs", "bookmarks", "history"]);

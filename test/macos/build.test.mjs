@@ -35,7 +35,7 @@ test("info.plist is valid and identifies the workflow", { skip: !darwin }, () =>
   const p = plistJson();
   assert.equal(p.bundleid, BUNDLE_ID);
   assert.equal(p.name, "Browser Search for Alfred");
-  assert.equal(p.version, "1.0.0");
+  assert.equal(p.version, "1.0.1");
 });
 
 const TAB_UID = "073BBDBA-2E7E-40A2-B550-706A1E1E9397";
@@ -192,7 +192,7 @@ test("add-on zip has manifest.json at its root", { skip: !darwin }, () => {
   assert.ok(names.includes("manifest.json"));
   assert.ok(!names.some((n) => n.includes(".DS_Store") || n.startsWith("addon/")));
   const manifest = JSON.parse(execFileSync("/usr/bin/unzip", ["-p", addonZip, "manifest.json"], { encoding: "utf8" }));
-  assert.equal(manifest.version, "1.0.0");
+  assert.equal(manifest.version, "1.0.1");
   assert.deepEqual(manifest.permissions, ["nativeMessaging", "tabs", "bookmarks", "history"]);
   assert.deepEqual(manifest.browser_specific_settings.gecko.data_collection_permissions, { required: ["browsingActivity", "bookmarksInfo"] });
   assert.equal(manifest.browser_specific_settings.gecko.strict_min_version, "140.0");
